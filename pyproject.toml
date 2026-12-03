@@ -10,6 +10,7 @@ requires-python = ">=3.9"
 dependencies = [
     "ragas[all]>=0.3.0",
     "openai>=1.0.0",
+    "requests>=2.32.5",
 ]
 
 [project.optional-dependencies]
